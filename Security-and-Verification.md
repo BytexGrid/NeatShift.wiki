@@ -4,36 +4,23 @@
 
 NeatShift takes security seriously:
 
-1. **Open Source**: All code is publicly available for review
-2. **Sigstore Signing**: Every release is cryptographically signed
+1. **Open Source**: All code is publicly available for review under GPL 3.0
+2. **GitHub Releases**: All releases are published through official GitHub channels
 3. **System Restore**: Automatic restore points before operations
 4. **Error Prevention**: Built-in validation and safety checks
 
 ## Verifying Releases
 
-All NeatShift releases are signed using Sigstore, a free and open-source signing service. Here's how to verify a release:
+Always download NeatShift from our official GitHub releases page to ensure you have an authentic version:
 
-### Using Sigstore CLI
+1. Visit [NeatShift Releases](https://github.com/BytexGrid/NeatShift/releases)
+2. Download the latest `NeatShift.exe`
+3. Verify the release was published by BytexGrid
 
-1. Install Sigstore:
-```powershell
-dotnet tool install --global Sigstore.Tool
-```
+### Understanding GitHub's Security
 
-2. Download the release files:
-   - `NeatShift.exe`
-   - `cert.pem`
-   - `signature.sig`
-
-3. Verify the signature:
-```powershell
-sigstore verify NeatShift.exe --certificate cert.pem --signature signature.sig
-```
-
-### Understanding Verification Results
-
-- ✅ **Success**: The signature is valid and matches our GitHub repository
-- ❌ **Failure**: Do not run the application if verification fails
+- ✅ **Official Release**: Downloaded from our GitHub repository
+- ❌ **Unofficial**: Do not download from other sources
 
 ## Administrator Privileges
 
@@ -54,10 +41,9 @@ NeatShift:
 
 When using NeatShift:
 1. Always download from our official GitHub releases
-2. Verify signatures before running
-3. Keep system restore enabled
-4. Review operations before confirming
-5. Regularly check for updates
+2. Keep system restore enabled
+3. Review operations before confirming
+4. Regularly check for updates
 
 ## Reporting Security Issues
 

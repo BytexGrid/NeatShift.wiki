@@ -6,7 +6,7 @@
 NeatShift is a Windows application that helps you organize files and folders while maintaining their accessibility through symbolic links.
 
 ### Is NeatShift free?
-Yes, NeatShift is completely free and open source.
+Yes, NeatShift is free software licensed under the GNU General Public License v3.0. You can use, modify, and distribute it freely under the terms of the GPL.
 
 ### What operating systems are supported?
 Windows 7 SP1 or later, with Windows 10/11 recommended for best experience.
@@ -66,12 +66,12 @@ Common causes:
 ### Is it safe to use?
 Yes! NeatShift is:
 1. Open source - code can be reviewed
-2. Signed with Sigstore
+2. Published through official GitHub releases
 3. Creates restore points
 4. Doesn't collect data
 
 ### How can I verify the download?
-See our [Security & Verification](Security-and-Verification) guide for instructions on verifying Sigstore signatures.
+Always download from our official [GitHub Releases](https://github.com/BytexGrid/NeatShift/releases) page. See our [Security & Verification](Security-and-Verification) guide for more details.
 
 ## Support
 
