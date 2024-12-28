@@ -30,9 +30,8 @@ When running NeatShift for the first time, you might see a Windows SmartScreen w
 
 3. Click "Run anyway"
    - This is safe because NeatShift is open source
-   - All our releases are signed using Sigstore for authenticity
-   - You can verify the signature using instructions in our [Security & Verification](Security-and-Verification) guide
-
+   - Also it has been scanned on multiple sites such as Virustotal.
+   
 ## Verifying Installation
 
 After installation:
