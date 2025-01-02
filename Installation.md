@@ -3,7 +3,7 @@
 ## System Requirements
 
 ### Minimum Requirements
-- Windows 7 SP1 or later
+- Windows 10 version 1809 (build 17763 or later)
 - Administrator privileges
 - 100 MB free disk space
 
